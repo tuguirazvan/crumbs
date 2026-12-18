@@ -1,0 +1,3 @@
+{"fill":{"solid":"srgb:0.09000,0.09000,0.09400,1.00000"},
+"groups":[{"specular":false,"layers":[{"glass":false,"image-name":"mark.svg","name":"mark"}],"shadow":{"kind":"none","opacity":0},"translucency":{"enabled":false,"value":0}}],
+"supported-platforms":{"squares":["macOS"]}}
